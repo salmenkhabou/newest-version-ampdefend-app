@@ -1,0 +1,23 @@
+# AMPDefend_APP - Repository .gitignore
+
+# Flutter SDK (ne pas inclure dans le repo)
+flutter/
+flutter_*.tar.xz
+flutter_*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production

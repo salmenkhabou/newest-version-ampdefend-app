@@ -1,0 +1,3 @@
+# Placeholder pour le logo AMPDefend
+# Cette image sera remplacée par le vrai logo
+placeholder_logo.png

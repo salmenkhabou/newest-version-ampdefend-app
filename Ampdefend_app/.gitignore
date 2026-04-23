@@ -1,0 +1,83 @@
+# Build/Dev files
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# iOS specific
+ios/.generated/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner.xcworkspace/
+
+# Android specific
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/captures/
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle/wrapper/
+
+# Web specific - Keep only essential source files
+# Generated/compiled web files (exclude from git)
+web/favicon.png
+web/main.dart.js
+web/main.dart.js.map
+web/flutter_service_worker.js
+web/version.json
+web/flutter.js
+web/meta.json
+web/assets/
+web/canvaskit/
+web/flutter_bootstrap.js
+web/icons/*.png
+web/icons/*.ico
+web/icons/*.svg
+!web/icons/.gitkeep
+
+# Flutter web build artifacts
+.dart_tool/flutter_build/
+**/*.js.map
+**/*.dill
+**/*.deps
+**/*.part.js
+**/*.incremental
+
+# Keep these essential web files in git:
+# web/index.html (source template)
+# web/manifest.json (PWA config)  
+# web/icons/.gitkeep (maintain folder structure)
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Dependencies
+pubspec.lock
+
+# Test coverage
+coverage/
+
+# Firebase
+firebase.json
+.firebaserc
+firebase-debug.log

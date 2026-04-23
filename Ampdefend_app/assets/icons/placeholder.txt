@@ -1,0 +1,8 @@
+# Placeholder pour les icônes
+# Ces fichiers seront remplacés par de vraies icônes SVG
+shield.svg
+alert.svg
+analytics.svg
+deploy.svg
+intelligence.svg
+api.svg
